@@ -1,0 +1,19 @@
+# Maven build
+target/
+
+# Generated screenshots
+Screenshots/
+
+# Report screenshots
+reports/screenshots/
+reports/spark/screenshots/
+
+# TestNG generated files
+test-output/
+output.txt
+
+# Assignment file
+src/test/resources/statement.pdf
+
+# Logs
+*.log
